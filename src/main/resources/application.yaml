@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: ugly-photos-backend
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+
+server:
+  port: 8080
